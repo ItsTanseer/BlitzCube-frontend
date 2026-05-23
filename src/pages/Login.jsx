@@ -57,7 +57,7 @@ export default function Login() {
         {/* Logo */}
         <div style={{ textAlign: 'center', marginBottom: '40px' }}>
           <div className="font-timer" style={{ fontSize: '28px', color: 'var(--accent)', letterSpacing: '0.15em', marginBottom: '8px' }}>
-            CUBE<span style={{ color: 'var(--text-primary)' }}>TIMER</span>
+            Blitz<span style={{ color: 'var(--text-primary)' }}>Cube</span>
           </div>
           <div style={{ color: 'var(--text-muted)', fontSize: '13px', letterSpacing: '0.05em' }}>
             Track your solves. Beat your PRs.

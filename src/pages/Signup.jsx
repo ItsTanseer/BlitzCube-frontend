@@ -71,7 +71,7 @@ export default function Signup() {
       <div className="animate-fade-in" style={{ width: '100%', maxWidth: '420px' }}>
         <div style={{ textAlign: 'center', marginBottom: '40px' }}>
           <div className="font-timer" style={{ fontSize: '28px', color: 'var(--accent)', letterSpacing: '0.15em', marginBottom: '8px' }}>
-            CUBE<span style={{ color: 'var(--text-primary)' }}>TIMER</span>
+            Blitz<span style={{ color: 'var(--text-primary)' }}>Cube</span>
           </div>
           <div style={{ color: 'var(--text-muted)', fontSize: '13px' }}>
             Track your solves. Beat your PRs.
