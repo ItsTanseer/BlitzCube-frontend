@@ -100,6 +100,12 @@ BlitzCube/
 
 ---
 
+
+
+```bash
+Backend repository: https://github.com/ItsTanseer/BlitzCube-backend
+```
+
 #  Getting Started
 
 ## 1. Clone the Repository
